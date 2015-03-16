@@ -1,3 +1,6 @@
+# Location
+After you've started either a new game or loaded an existing game once with the mod loaded, you'll be able to edit your config file at `%LocalAppData%\Colossal Order\Cities_Skylines\ModConfig\reddit-for-chirpy.txt`
+
 # Default configuration
 ```
 # Reddit for Chirpy
