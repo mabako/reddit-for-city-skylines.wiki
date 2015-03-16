@@ -1,6 +1,7 @@
 # Default configuration
 ```
 # Reddit for Chirpy
+# https://github.com/mabako/reddit-for-city-skylines/wiki/Configuration
 
 # How often should new messages be displayed?
 # Default: 300 (which is 5 minutes)
