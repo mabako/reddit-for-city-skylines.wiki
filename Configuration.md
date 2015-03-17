@@ -1,5 +1,9 @@
 # Location
-After you've started either a new game or loaded an existing game once with the mod loaded, you'll be able to edit your config file at `%LocalAppData%\Colossal Order\Cities_Skylines\ModConfig\reddit-for-chirpy.txt`
+After you've started either a new game or loaded an existing game once with the mod loaded, you'll be able to edit your config file at
+
+- Windows: `%LocalAppData%\Colossal Order\Cities_Skylines\ModConfig\reddit-for-chirpy.txt`
+- OS X: `~/Library/Application Support/Colossal Order/Cities_Skylines/ModConfig/reddit-for-chirpy.txt`
+- Linux: `~/.local/share/Colossal Order/Cities_Skylines/ModConfig/reddit-for-chirpy.txt` 
 
 # Default configuration
 ```
