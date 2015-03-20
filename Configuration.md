@@ -28,3 +28,14 @@ noSound=0
 # /user/ccaatt/m/chirps/new
 
 ```
+
+## Experimental config options
+
+These may go away any time.
+
+```
+# block any of the default citizen chirps
+# 1 only removes some
+# 2 removes all
+filterMessages=2
+```
