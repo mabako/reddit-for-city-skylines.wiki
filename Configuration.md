@@ -14,10 +14,11 @@ After you've started either a new game or loaded an existing game once with the 
 # Default: 300 (which is 5 minutes)
 updateFrequency=300
 
-# Set this to 1 to disable chirping sounds.
-#   Breaks compatibility with non-default chirper panels (like the marquee one).
-#   Set to 2 to force the popup to open after each new message, 1 will leave it collapsed.
-noSound=0
+# How should names be handled?
+# Default: 0 (disabled)
+# Set this to '1' to use CIM names instead of reddit usernames.
+# Set this to '2' to permanently rename CIMs to reddit users.
+associationMode=0
 
 # One subreddit per line
 /r/ShowerThoughts/rising/
@@ -27,15 +28,12 @@ noSound=0
 # Multireddit example (remove the '#' to use)
 # /user/ccaatt/m/chirps/new
 
-```
+# Filters some or all chirps made by your citizen if enabled
+# Default: 0 (disabled)
+# Set this to '1' to hide useless chirps
+# Set this to '2' to hide all chirps
+# This may break mod compatibility.
+filterMessages=0
 
-## Experimental config options
-
-These may go away any time.
-
-```
-# block any of the default citizen chirps
-# 1 only removes some
-# 2 removes all
-filterMessages=2
-```
+# Enable automated hashtags?
+hashtags=1
