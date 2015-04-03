@@ -37,3 +37,10 @@ filterMessages=0
 
 # Enable automated hashtags?
 hashtags=1
+
+# What should happen when you click on reddit chirps?
+# Default: 0 (open Steam Overlay)
+# Set this to '1' to copy to clipboard
+# Set this to '2' to open your system browser
+# Set this to '3' for nothing to happen
+clickBehaviour=0
